@@ -1,0 +1,20 @@
+def student_info():
+    name = input("Enter your name: ")
+    surname = input("Enter your surname: ")
+    age = int(input("Enter your age: "))
+    upper_name = name.upper() + " " + surname.upper()
+    title_name = name.title() + " " + surname.title()
+    age_in_months = age *12
+    fav_num = float(input("Enter your favorite number: "))
+    rounded_num = round(fav_num, 2)
+    print(f" Welcome {upper_name}")
+    print(f" Welcome {title_name}")
+    print(f" you are {age_in_months} months old")
+    print(f" your favorite number to 2 decimals is {rounded_num}")
+    print("the following are the data types of the values stored")
+    print(type(name))
+    print(type(surname))
+    print(type(age))
+    print(type(fav_num))
+if __name__ == "__main__":
+    student_info()
